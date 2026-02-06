@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Design",
+  "description": "AI-powered interior design and in-app commerce platform transforming inspiration into reality.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
